@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-6tutqa.nuansa138.xyz/sitemap.xml
